@@ -46,7 +46,7 @@ if ($conn) {
         array('id' => 3, 'title' => 'Git & GitHub',          'author' => 'Lê Văn C',    'price' => 99000),
     );
 }
-$version = 'v2.0';   // doi so nay roi push de kiem tra CI/CD
+$version = 'v3.0';  
 ?>
 <!DOCTYPE html>
 <html lang="vi">
