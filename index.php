@@ -1,3 +1,4 @@
+
 <?php
 require 'config.php';
 
@@ -44,9 +45,11 @@ if ($conn) {
         array('id' => 1, 'title' => 'Lập trình PHP căn bản', 'author' => 'Nguyễn Văn A', 'price' => 85000),
         array('id' => 2, 'title' => 'Docker cho người mới',   'author' => 'Trần Thị B',  'price' => 120000),
         array('id' => 3, 'title' => 'Git & GitHub',          'author' => 'Lê Văn C',    'price' => 99000),
+                array('id' => 4, 'title' => 'MySQL thực hành',      'author' => 'Phạm Văn D',  'price' => 75000),
     );
 }
 $version = 'v3.0';  
+
 ?>
 <!DOCTYPE html>
 <html lang="vi">
